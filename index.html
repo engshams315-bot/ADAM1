@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noir Escapes | The Unseen Awaits</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        noir: {
+                            purple: '#1a0b2e',
+                            deep: '#050a1f',
+                            neon: '#9d00ff',
+                            blue: '#00d2ff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-noir-deep text-white font-sans">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-2xl font-serif font-bold tracking-tighter text-glow-purple">
+            NOIR <span class="text-noir-blue">ESCAPES</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-widest uppercase">
+            <a href="index.html" class="text-noir-blue">Home</a>
+            <a href="about.html" class="hover:text-noir-blue transition-colors duration-300">About Us</a>
+            <a href="services.html" class="hover:text-noir-blue transition-colors duration-300">Services</a>
+            <a href="destinations.html" class="hover:text-noir-blue transition-colors duration-300">Realms</a>
+            <a href="contact.html" class="hover:text-noir-blue transition-colors duration-300">Contact</a>
+            <button class="theme-toggle-btn text-white focus:outline-none ml-4">
+                <svg class="w-6 h-6 sun hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path></svg>
+                <svg class="w-6 h-6 moon block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+            </button>
+        </div>
+        <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-noir-deep/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-500 ease-in-out">
+        <div class="flex flex-col items-center justify-center h-full space-y-12">
+            <button id="close-menu" class="absolute top-8 right-8 text-white focus:outline-none">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <a href="index.html" class="text-3xl font-serif tracking-widest text-noir-blue transition-all">HOME</a>
+            <a href="about.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">ABOUT US</a>
+            <a href="services.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">SERVICES</a>
+            <a href="destinations.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">REALMS</a>
+            <a href="contact.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">CONTACT</a>
+            <button class="theme-toggle-btn text-white focus:outline-none">
+                <span class="text-xs tracking-[0.3em] uppercase">Toggle Theme</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0 slider-container">
+            <div class="slide active">
+                <img src="images/hero-home.jpg" alt="Futuristic Travel 1" class="w-full h-full object-cover opacity-40 scale-110 parallax" data-speed="0.2">
+            </div>
+            <div class="slide">
+                <img src="images/dest-1.jpg" alt="Futuristic Travel 2" class="w-full h-full object-cover opacity-40 scale-110">
+            </div>
+            <div class="slide">
+                <img src="images/dest-2.jpg" alt="Futuristic Travel 3" class="w-full h-full object-cover opacity-40 scale-110">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-noir-deep/20 via-transparent to-noir-deep"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl">
+            <h1 class="text-5xl md:text-8xl font-serif mb-6 fade-in tracking-tight">
+                The <span class="text-glow-purple">Unseen</span> Awaits
+            </h1>
+            <p class="text-lg md:text-xl font-light mb-10 text-gray-300 fade-in tracking-widest uppercase">
+                Step into the shadows of luxury. Where ordinary ends, your journey begins.
+            </p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center fade-in">
+                <a href="destinations.html" class="btn-noir px-10 py-4 glass border-white/20 text-sm tracking-[0.2em] font-semibold hover:bg-white/10">
+                    EXPLORE THE UNKNOWN
+                </a>
+                <a href="contact.html" class="btn-noir px-10 py-4 bg-noir-purple text-sm tracking-[0.2em] font-semibold glow-purple">
+                    RESERVE YOUR REALM
+                </a>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute bottom-20 left-1/2 -translate-x-1/2 floating hidden md:block">
+            <div class="w-px h-24 bg-gradient-to-b from-noir-blue to-transparent mx-auto"></div>
+            <p class="text-[10px] tracking-[0.5em] uppercase text-gray-500 mt-4">Scroll to descend</p>
+        </div>
+    </header>
+
+    <!-- Intro Section -->
+    <section class="py-24 px-6 md:px-24">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="fade-in">
+                <h2 class="text-4xl md:text-5xl font-serif mb-8 leading-tight">
+                    Beyond the <span class="text-noir-blue">Horizon</span> of Expectations
+                </h2>
+                <p class="text-gray-400 leading-relaxed text-lg mb-6">
+                    In a world of constant noise, we curate the silence. Noir Escapes is not just travel; it's a recalibration of your soul. We venture where maps fade, offering glimpses into hidden worlds that remain invisible to the common traveler.
+                </p>
+                <p class="text-gray-400 leading-relaxed text-lg">
+                    Every journey is a narrative, whispered in neon and shadow, designed for those who seek the profound over the popular.
+                </p>
+            </div>
+            <div class="relative fade-in">
+                <div class="absolute -inset-4 bg-noir-purple/20 blur-3xl rounded-full"></div>
+                <img src="images/intro-home.jpg" alt="Luxury Interior" class="relative rounded-2xl glass shadow-2xl border-white/10 w-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Realm -->
+    <section class="py-24 bg-noir-purple/10">
+        <div class="text-center mb-16 px-4">
+            <span class="text-[12px] tracking-[0.4em] text-noir-blue uppercase font-bold mb-4 block fade-in">Featured Realms</span>
+            <h2 class="text-4xl md:text-6xl font-serif fade-in">Curated Destinations</h2>
+        </div>
+        
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 px-6">
+            <!-- Realm 1 -->
+            <div class="group relative overflow-hidden rounded-2xl fade-in h-[500px]">
+                <img src="images/dest-1.jpg" alt="Neo-Tokyo" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-noir-deep via-noir-deep/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-8 w-full">
+                    <h3 class="text-2xl font-serif mb-2">The Neon Pulse</h3>
+                    <p class="text-sm text-gray-400 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        Dive into the electric heart of urban legends where future meets tradition.
+                    </p>
+                    <a href="destinations.html" class="text-xs tracking-widest border-b border-noir-blue pb-1 text-noir-blue uppercase font-bold">Discover</a>
+                </div>
+            </div>
+            <!-- Realm 2 -->
+            <div class="group relative overflow-hidden rounded-2xl fade-in h-[500px]">
+                <img src="images/dest-2.jpg" alt="Arctic Glass" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-noir-deep via-noir-deep/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-8 w-full">
+                    <h3 class="text-2xl font-serif mb-2">Etheric Silence</h3>
+                    <p class="text-sm text-gray-400 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        Experience the crystalline beauty of the frozen north under the aurora's glow.
+                    </p>
+                    <a href="destinations.html" class="text-xs tracking-widest border-b border-noir-blue pb-1 text-noir-blue uppercase font-bold">Discover</a>
+                </div>
+            </div>
+            <!-- Realm 3 -->
+            <div class="group relative overflow-hidden rounded-2xl fade-in h-[500px]">
+                <img src="images/dest-3.jpg" alt="Desert Oasis" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-noir-deep via-noir-deep/20 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 p-8 w-full">
+                    <h3 class="text-2xl font-serif mb-2">Sands of Time</h3>
+                    <p class="text-sm text-gray-400 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        A futuristic oasis hidden within the shifting dunes of an ancient world.
+                    </p>
+                    <a href="destinations.html" class="text-xs tracking-widest border-b border-noir-blue pb-1 text-noir-blue uppercase font-bold">Discover</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 px-6 md:px-24 border-t border-white/10">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-2">
+                <div class="text-2xl font-serif font-bold tracking-tighter text-glow-purple mb-6">
+                    NOIR <span class="text-noir-blue">ESCAPES</span>
+                </div>
+                <p class="text-gray-500 max-w-sm mb-8">
+                    Crafting extraordinary journeys for the modern pioneer. The world is large, but our reach is deeper.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-noir-blue transition-colors">Instagram</a>
+                    <a href="#" class="text-gray-400 hover:text-noir-blue transition-colors">Vero</a>
+                    <a href="#" class="text-gray-400 hover:text-noir-blue transition-colors">LinkedIn</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-xs tracking-[0.3em] uppercase font-bold mb-8">The Collection</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="about.html" class="hover:text-white transition-colors">Our Essence</a></li>
+                    <li><a href="destinations.html" class="hover:text-white transition-colors">Realms</a></li>
+                    <li><a href="services.html" class="hover:text-white transition-colors">Experiences</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xs tracking-[0.3em] uppercase font-bold mb-8">Connect</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="contact.html" class="hover:text-white transition-colors">Inquiries</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Terms of Access</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center pt-12 border-t border-white/5">
+            <p class="text-[10px] tracking-[0.2em] uppercase text-gray-600">&copy; 2026 Noir Escapes. All rights reserved. Built for the future.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="fixed bottom-10 right-10 z-50 glass p-4 opacity-0 pointer-events-none transition-all duration-300 hover:glow-blue">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

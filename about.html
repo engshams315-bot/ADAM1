@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Essence | Noir Escapes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        noir: {
+                            purple: '#1a0b2e',
+                            deep: '#050a1f',
+                            neon: '#9d00ff',
+                            blue: '#00d2ff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-noir-deep text-white font-sans">
+    <!-- Navbar (same as index) -->
+    <nav class="fixed w-full z-50 glass-nav py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-2xl font-serif font-bold tracking-tighter text-glow-purple">
+            NOIR <span class="text-noir-blue">ESCAPES</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-widest uppercase">
+            <a href="index.html" class="hover:text-noir-blue transition-colors duration-300">Home</a>
+            <a href="about.html" class="text-noir-blue">About Us</a>
+            <a href="services.html" class="hover:text-noir-blue transition-colors duration-300">Services</a>
+            <a href="destinations.html" class="hover:text-noir-blue transition-colors duration-300">Realms</a>
+            <a href="contact.html" class="hover:text-noir-blue transition-colors duration-300">Contact</a>
+            <button class="theme-toggle-btn text-white focus:outline-none ml-4">
+                <svg class="w-6 h-6 sun hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path></svg>
+                <svg class="w-6 h-6 moon block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+            </button>
+        </div>
+        <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu (same as index) -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-noir-deep/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-500 ease-in-out">
+        <div class="flex flex-col items-center justify-center h-full space-y-12">
+            <button id="close-menu" class="absolute top-8 right-8 text-white focus:outline-none">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <a href="index.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">HOME</a>
+            <a href="about.html" class="text-3xl font-serif tracking-widest text-noir-blue transition-all">ABOUT US</a>
+            <a href="services.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">SERVICES</a>
+            <a href="destinations.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">REALMS</a>
+            <a href="contact.html" class="text-3xl font-serif tracking-widest hover:text-noir-purple transition-all">CONTACT</a>
+            <button class="theme-toggle-btn text-white focus:outline-none">
+                <span class="text-xs tracking-[0.3em] uppercase">Toggle Theme</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative pt-40 pb-20 px-6 md:px-24">
+        <div class="max-w-4xl">
+            <span class="text-[12px] tracking-[0.5em] text-noir-blue uppercase font-bold mb-4 block fade-in">Our Genesis</span>
+            <h1 class="text-5xl md:text-7xl font-serif mb-12 fade-in">
+                The Architects of <br><span class="text-glow-purple italic">Extraordinary</span>
+            </h1>
+            <p class="text-xl text-gray-400 leading-relaxed font-light max-w-2xl fade-in">
+                Noir Escapes was born from a simple realization: the most profound experiences don't happen in the light of day. They occur in the margins, the shadows, and the quiet moments between destinations.
+            </p>
+        </div>
+    </header>
+
+    <!-- Story Section -->
+    <section class="py-24 px-6 md:px-24">
+        <div class="grid md:grid-cols-2 gap-20 items-center max-w-7xl mx-auto">
+            <div class="relative fade-in">
+                <img src="images/about-story.jpg" alt="Atmospheric Design" class="rounded-3xl glass border-white/5 shadow-2xl w-full">
+            </div>
+            <div class="fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif mb-8 leading-tight">Beyond the Traditional</h2>
+                <div class="space-y-6 text-gray-400 leading-relaxed">
+                    <p>
+                        We didn't start as a travel agency. We started as a collective of explorers, artists, and dreamers who found ourselves increasingly disenchanted by the sanitized, pre-packaged versions of travel that dominated the market.
+                    </p>
+                    <p>
+                        Our mission isn't to show you the world—it's to help you feel it. We believe luxury is not defined by thread count or gold leaf, but by the rarity of the experience and the depth of the connection.
+                    </p>
+                    <p>
+                        Every member of the Noir Escapes team is a curator of the unseen. We spend our lives scouting the edges of the map, building relationships with the keepers of local secrets, and designing journeys that are as unique as a fingerprint.
+                    </p>
+                </div>
+                <div class="mt-12 grid grid-cols-2 gap-8 border-t border-white/10 pt-12">
+                    <div>
+                        <div class="text-3xl font-serif text-noir-blue mb-2">9+</div>
+                        <div class="text-[10px] tracking-widest uppercase text-gray-500 font-bold">Years of Exploration</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-serif text-noir-blue mb-2">120+</div>
+                        <div class="text-[10px] tracking-widest uppercase text-gray-500 font-bold">Secret Realms Discovered</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="py-24 bg-noir-purple/5">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl md:text-5xl font-serif mb-16 fade-in">The Noir Philosophy</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="fade-in">
+                    <div class="w-12 h-12 glass border-white/20 mx-auto mb-6 flex items-center justify-center text-noir-blue">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 21l-8.228-6.171c-1.314-.985-1.314-3.033 0-4.018L12 4.64l8.228 6.171c1.314.985 1.314 3.033 0 4.018L12 21z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Silence over Noise</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">We prioritize moments of stillness and introspection in a loud world.</p>
+                </div>
+                <div class="fade-in">
+                    <div class="w-12 h-12 glass border-white/20 mx-auto mb-6 flex items-center justify-center text-noir-purple">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Depth over Distance</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">It's not about how far you go, but how deeply you engage with the destination.</p>
+                </div>
+                <div class="fade-in">
+                    <div class="w-12 h-12 glass border-white/20 mx-auto mb-6 flex items-center justify-center text-noir-blue">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif mb-4">Intuition over Itineraries</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">We leave room for the unexpected, allowing the journey to unfold naturally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index) -->
+    <footer class="py-20 px-6 md:px-24 border-t border-white/10">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-2">
+                <div class="text-2xl font-serif font-bold tracking-tighter text-glow-purple mb-6">
+                    NOIR <span class="text-noir-blue">ESCAPES</span>
+                </div>
+                <p class="text-gray-500 max-w-sm mb-8">
+                    Crafting extraordinary journeys for the modern pioneer. The world is large, but our reach is deeper.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-noir-blue transition-colors">Instagram</a>
+                    <a href="#" class="text-gray-400 hover:text-noir-blue transition-colors">Vero</a>
+                    <a href="#" class="text-gray-400 hover:text-noir-blue transition-colors">LinkedIn</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-xs tracking-[0.3em] uppercase font-bold mb-8">The Collection</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="about.html" class="hover:text-white transition-colors">Our Essence</a></li>
+                    <li><a href="destinations.html" class="hover:text-white transition-colors">Realms</a></li>
+                    <li><a href="services.html" class="hover:text-white transition-colors">Experiences</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xs tracking-[0.3em] uppercase font-bold mb-8">Connect</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="contact.html" class="hover:text-white transition-colors">Inquiries</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Terms of Access</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center pt-12 border-t border-white/5">
+            <p class="text-[10px] tracking-[0.2em] uppercase text-gray-600">&copy; 2026 Noir Escapes. All rights reserved. Built for the future.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="fixed bottom-10 right-10 z-50 glass p-4 opacity-0 pointer-events-none transition-all duration-300 hover:glow-blue">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
